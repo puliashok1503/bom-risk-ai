@@ -1,0 +1,11 @@
+PartNumber,Material,Cost,Lifecycle,LeadTime,Supplier
+IC001,Silicon,125.50,Active,12,TechCorp
+RES002,Carbon Film,0.25,Active,2,ResistorCo
+CAP003,Ceramic with Lead,2.10,NRND,18,CapSupply
+CONN004,PVC Housing,15.75,Active,6,ConnectMax
+MCU005,Silicon,85.00,EOL,24,ChipMaker
+TRANS006,Silicon Germanium,45.30,Active,8,SemiCorp
+DIODE007,Silicon,1.85,Active,4,DiodeTech
+IND008,Ferrite Core,12.40,Active,10,InductorPro
+CRYSTAL009,Quartz,8.90,NRND,14,FreqTech
+SWITCH010,PVC with Phthalates,22.60,Active,16,SwitchMaster
